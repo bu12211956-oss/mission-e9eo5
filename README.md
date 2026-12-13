@@ -1,4 +1,4 @@
-#  = '2';
+ #  = '2';
 service cloud.firestore {
   match /databases/{database}/documents {
     function signedIn() {
